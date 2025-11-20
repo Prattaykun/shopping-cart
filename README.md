@@ -18,7 +18,7 @@ Ideal for learning **full-stack architecture**, **Java + React integration**, an
 
 ### **1️⃣ Start PostgreSQL (Docker)**
 
-From project root:
+From project root/shopping:
 
 ```bash
 docker compose up -d
